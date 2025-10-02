@@ -1,0 +1,450 @@
+{% extends 'base.html' %}
+{% load static %}
+{% load crispy_forms_tags %}
+{% block content %}
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero section black-background">
+
+      <div class="container">
+        <div class="row gy-4 justify-content-center justify-content-lg-between">
+          <div class="col-lg-5 order-2 order-lg-1 d-flex flex-column justify-content-center">
+            <h1 data-aos="fade-up">Enjoy Your Healthy<br>Delicious Food</h1>
+            <div class="d-flex" data-aos="fade-up" data-aos-delay="200">
+
+              <a href="{% url 'reservation'%}" class="btn-get-started" id="bookTableBtn" >Booka a Table</a>
+
+            </div>
+          </div>
+          <div class="col-lg-5 order-1 order-lg-2 hero-img" data-aos="zoom-out">
+            <img src="{% static '/img/hero-img.png' %}" class="img-fluid animated" alt="">
+          </div>
+        </div>
+      </div>
+    </section>
+        <!-- About Section -->
+    <section id="about" class="about section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2 class="text-light">About Us<br></h2>
+        <p><span>Learn More</span> <span class="description-title">About Us</span></p>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+
+        <div class="row gy-4">
+          <div class="col-lg-7" data-aos="fade-up" data-aos-delay="100">
+            <img src="{% static 'img/haya1.jpg' %}" class="img-fluid mb-4" alt="">
+            <div class="container mt-5">
+              <h2>Freshly baked cakes and pastries daily. Custom cakes made for every special occasions. Cozy spot to relax and enjoy delightful treats.</h2><br>
+              <hr style="color:red;">
+            </div>
+          </div>
+          <div class="col-lg-5" data-aos="fade-up" data-aos-delay="250">
+            <div class="content ps-0 ps-lg-5">
+              <p class="fst-italic">
+                We’re more than just a bakery — we’re your neighborhood spot for comfort, flavor, and a little indulgence. Every morning starts with the aroma of freshly baked cakes, pastries, and buttery croissants. But that’s just the beginning. Our menu also features hearty burgers, handcrafted sandwiches, and savory bites made to satisfy every craving. Whether you're celebrating a special occasion with a custom cake or grabbing a quick lunch with friends, we’ve got something delicious waiting for you. Come in, relax, and enjoy the treats that make every day feel special.
+              </p>
+              <div class="position-relative mt-4">
+                <img src="{% static 'img/haya2.jpg' %}" class="img-fluid" alt="">
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /About Section -->
+
+    <!-- Why Us Section -->
+    <section id="why-us" class="why-us section" style="background:#e3e3dc;">
+
+      <div class="container " >
+
+        <div class="row gy-4">
+
+          <div class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
+            <div class="text-black">
+              <h3>Why Choose Haya</h3>
+              <p>
+                Hungry for something extraordinary? Haya serves up more than just delicious bites—we deliver joy on a plate. With bold flavors, speedy service, and a menu that celebrates freshness, choosing Haya means choosing happiness.
+              </p>
+              <img src="{% static 'img/haya5.jpg' %}" class="img-fluid mb-4" alt="">
+            </div>
+          </div><!-- End Why Box -->
+          <div class="col-lg-8 d-flex align-items-stretch">
+            <div class="row gy-4" data-aos="fade-up" data-aos-delay="200">
+
+              <div class="col-xl-4">
+                <div class="icon-box d-flex flex-column justify-content-center align-items-center">
+                  <i class="bi bi-clipboard-data"></i>
+                  <h4>Crafted Flavors-Cozy Moments</h4>
+                  <p>Step into a world of flavor at Haya, where every plate is a promise of freshness and comfort. From handcrafted brews to hearty meals, we serve up moments worth savoring. Whether you're catching up with friends or enjoying a quiet solo bite, our cozy ambiance and delicious menu make every visit special.</p>
+                </div>
+              </div><!-- End Icon Box -->
+
+              <div class="col-xl-4" data-aos="fade-up" data-aos-delay="300">
+                <div class="icon-box d-flex flex-column justify-content-center align-items-center">
+                  <i class="bi bi-gem"></i>
+                  <h4>Elevated Café Experience</h4>
+                  <p>At Haya, we believe quality is the secret ingredient. Every item on our menu is crafted with care. Our team is passionate about delivering excellence—whether it's a perfectly brewed coffee or a beautifully plated meal.</p>
+                </div>
+              </div><!-- End Icon Box -->
+
+              <div class="col-xl-4" data-aos="fade-up" data-aos-delay="400">
+                <div class="icon-box d-flex flex-column justify-content-center align-items-center">
+                  <i class="bi bi-inboxes"></i>
+                  <h4>Reliability You Can Taste</h4>
+                  <p>we believe great food deserves great service. From quick order processing to attentive staff, we’ve fine-tuned every detail to make your visit effortless and enjoyable. Whether you're dining in or grabbing a takeaway, our team ensures everything runs like clockwork—so you can relax and savor the moment.</p>
+                </div>
+              </div><!-- End Icon Box -->
+
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section><!-- /Why Us Section -->
+
+          <section id="stats" class="stats section dark-background">
+
+                <img src="{% static 'img/haya6.jpg' %}" alt="" data-aos="fade-in">
+
+                </div>
+              </section>
+
+<!-- Menu Section -->
+    <section id="menu" class="menu section">
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2 class="text-light">Menu</h2>
+        <p><span>Check Our</span> <span class="description-title">Delicious Menu</span></p>
+      </div><!-- End Section Title -->
+      <div class="container">
+
+        <ul class="nav nav-tabs d-flex justify-content-center" data-aos="fade-up" data-aos-delay="100">
+
+          <li class="nav-item">
+            <a class="nav-link active show" data-bs-toggle="tab" data-bs-target="#menu-starters">
+              <h4>Savory Mains</h4>
+            </a>
+          </li><!-- End tab nav item -->
+
+          <li class="nav-item">
+            <a class="nav-link" data-bs-toggle="tab" data-bs-target="#menu-breakfast">
+              <h4>Beverages</h4>
+            </a><!-- End tab nav item -->
+
+        </ul>
+
+        <div class="tab-content" data-aos="fade-up" data-aos-delay="200">
+
+          <div class="tab-pane fade active show" id="menu-starters">
+
+            <div class="tab-header text-center">
+              <h3>Savory Mains</h3>
+            </div>
+
+            <div class="row gy-5">
+                  {% for c in savory_items %}
+              <div class="col-lg-4 menu-item d-flex flex-column align-items-center text-center">
+                <a href="{{c.image.url}}" class="glightbox"><img src="{{c.image.url}}" class="menu-img img-fluid" alt="" style="width:300px; height:200px; object-fit:cover; display:block; border-radius:8px;"></a>
+               <div>
+                <h4 style="margin-top:10px;"><u><a href="{% url 'item' c.pk %}">{{c.name}}</a></u></h4>
+                 </div>
+              </div><!-- Menu Item -->
+                {% endfor %}
+            </div>
+
+          </div><!-- End Starter Menu Content -->
+
+          <div class="tab-pane fade" id="menu-breakfast">
+
+            <div class="tab-header text-center">
+              <h3>Beverages</h3>
+            </div>
+
+            <div class="row gy-5">
+                  {% for c in beverage_items %}
+              <div class="col-lg-4 menu-item d-flex flex-column align-items-center text-center">
+                <a href="{{c.image.url}}" class="glightbox"><img src="{{c.image.url}}" class="menu-img img-fluid" alt="" style="width:300px; height:200px; object-fit:cover; display:block; border-radius:8px;" ></a>
+               <h4 style="margin-top:10px;"><u><a href="{% url 'item' c.pk %}">{{c.name}}</a></u></h4>
+              </div><!-- Menu Item -->
+                {% endfor %}
+            </div>
+          </div><!-- End Breakfast Menu Content -->
+
+        </div>
+
+      </div>
+</section> <!--End Menu section -->
+
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2 class="text-light">TESTIMONIALS</h2>
+        <p>What Are They <span class="description-title">Saying About Us</span></p>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+        <div style="background-color: rgba(255, 255, 255, 0.8); color: black; border-radius: 1rem; ">
+
+        <div class="swiper init-swiper">
+          <script type="application/json" class="swiper-config">
+            {
+              "loop": true,
+              "speed": 600,
+              "autoplay": {
+                "delay": 5000
+              },
+              "slidesPerView": "auto",
+              "pagination": {
+                "el": ".swiper-pagination",
+                "type": "bullets",
+                "clickable": true
+              }
+            }
+          </script>
+          <div class="swiper-wrapper">
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <div class="row gy-4 justify-content-center">
+                  <div class="col-lg-6">
+                    <div class="testimonial-content">
+                      <p>
+                        <i class="bi bi-quote quote-icon-left"></i>
+                        <span>Proin iaculis purus consequat sem cure digni ssim donec porttitora entum suscipit rhoncus. Accusantium quam, ultricies eget id, aliquam eget nibh et. Maecen aliquam, risus at semper.</span>
+                        <i class="bi bi-quote quote-icon-right"></i>
+                      </p>
+                      <h3>Saul Goodman</h3>
+                      <h4>Ceo &amp; Founder</h4>
+                      <div class="stars">
+                        <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-lg-2 text-center">
+                    <img src="{% static 'img/testimonials/testimonials-1.jpg' %}" class="img-fluid testimonial-img" alt="">
+                  </div>
+                </div>
+              </div>
+            </div><!-- End testimonial item -->
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <div class="row gy-4 justify-content-center">
+                  <div class="col-lg-6">
+                    <div class="testimonial-content">
+                      <p>
+                        <i class="bi bi-quote quote-icon-left"></i>
+                        <span>Export tempor illum tamen malis malis eram quae irure esse labore quem cillum quid cillum eram malis quorum velit fore eram velit sunt aliqua noster fugiat irure amet legam anim culpa.</span>
+                        <i class="bi bi-quote quote-icon-right"></i>
+                      </p>
+                      <h3>Sara Wilsson</h3>
+                      <h4>Designer</h4>
+                      <div class="stars">
+                        <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-lg-2 text-center">
+                    <img src="{% static 'img/testimonials/testimonials-2.jpg' %}" class="img-fluid testimonial-img" alt="">
+                  </div>
+                </div>
+              </div>
+            </div><!-- End testimonial item -->
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <div class="row gy-4 justify-content-center">
+                  <div class="col-lg-6">
+                    <div class="testimonial-content">
+                      <p>
+                        <i class="bi bi-quote quote-icon-left"></i>
+                        <span>Enim nisi quem export duis labore cillum quae magna enim sint quorum nulla quem veniam duis minim tempor labore quem eram duis noster aute amet eram fore quis sint minim.</span>
+                        <i class="bi bi-quote quote-icon-right"></i>
+                      </p>
+                      <h3>Jena Karlis</h3>
+                      <h4>Store Owner</h4>
+                      <div class="stars">
+                        <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-lg-2 text-center">
+                    <img src="{% static 'img/testimonials/testimonials-3.jpg' %}" class="img-fluid testimonial-img" alt="">
+                  </div>
+                </div>
+              </div>
+            </div><!-- End testimonial item -->
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <div class="row gy-4 justify-content-center">
+                  <div class="col-lg-6">
+                    <div class="testimonial-content">
+                      <p>
+                        <i class="bi bi-quote quote-icon-left"></i>
+                        <span>Fugiat enim eram quae cillum dolore dolor amet nulla culpa multos export minim fugiat minim velit minim dolor enim duis veniam ipsum anim magna sunt elit fore quem dolore labore illum veniam.</span>
+                        <i class="bi bi-quote quote-icon-right"></i>
+                      </p>
+                      <h3>John Larson</h3>
+                      <h4>Entrepreneur</h4>
+                      <div class="stars">
+                        <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-lg-2 text-center">
+                    <img src="{% static 'img/testimonials/testimonials-4.jpg' %}" class="img-fluid testimonial-img" alt="">
+                  </div>
+                </div>
+              </div>
+            </div><!-- End testimonial item -->
+
+          </div>
+          <div class="swiper-pagination"></div>
+        </div>
+
+      </div>
+      </div>
+    </section><!-- /Testimonials Section -->
+
+    <!-- Events Section -->
+    <section id="events" class="events section">
+      <div id="carouselExampleInterval" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active" data-bs-interval="10000">
+      <img src="{% static 'img/events-3.jpg'%}" class="d-block w-100" alt="..." style="height:450px;">
+       <div class="carousel-caption d-none d-md-block">
+         <div style="background-color: rgba(0, 0, 0, 0.5); color: white; padding: 0.5rem;">
+        <h3 class="text-light fw-bold">Birthday Parties</h3>
+              <p class="description">
+                Celebrate your special day with Haya’s signature blend of flavor and festivity. Whether it’s an intimate gathering or a lively bash, we craft birthday experiences that sparkle with joy, comfort, and unforgettable taste.
+              </p>
+         </div>
+      </div>
+    </div>
+    <div class="carousel-item" data-bs-interval="2000">
+      <img src="{% static 'img/events-2.jpg'%}" class="d-block w-100" alt="..."  style="height:450px;" >
+       <div class="carousel-caption d-none d-md-block">
+         <div style="background-color: rgba(0, 0, 0, 0.5); color: white; padding: 0.5rem;">
+        <h2 class="text-light fw-bold">Private Parties</h2>
+              <p class="description">
+                Intimate moments deserve thoughtful settings. At Haya, our private party experiences are designed for those who value connection, comfort, and curated flavor. Whether it's a family gathering, a quiet celebration, or a special milestone, we provide the perfect backdrop for meaningful memories.
+              </p>
+         </div>
+      </div>
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleInterval" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleInterval" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+      </div>
+    </section>  <!-- /Events Section -->
+<!-- Contact Section -->
+    <section id="contact" class="contact section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2 class="text-light">Contact</h2>
+        <p><span>Need Help?</span> <span class="description-title">Contact Us</span></p>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="mb-5">
+          <iframe style="width: 100%; height: 400px;" src="https://www.google.com/maps/place/Haya+cafe+and+cake/@10.3709513,76.3077288,16.52z/data=!4m6!3m5!1s0x3ba7f9d75fb96013:0xa1bec9597cd67084!8m2!3d10.3716281!4d76.3079665!16s%2Fg%2F11ybx7r8cy?entry=ttu&g_ep=EgoyMDI1MDkyOC4wIKXMDSoASAFQAw%3D%3D" frameborder="0" allowfullscreen=""></iframe>
+        </div><!-- End Google Maps -->
+
+        <div class="row gy-4">
+
+          <div class="col-md-6">
+            <div class="info-item d-flex align-items-center" data-aos="fade-up" data-aos-delay="200">
+              <i class="icon bi bi-geo-alt flex-shrink-0"></i>
+              <div>
+                <h3>Address</h3>
+                <p>OLD NH, Gandhi Nagar Rd, Kodakara, Kerala 680684</p>
+              </div>
+            </div>
+          </div><!-- End Info Item -->
+
+          <div class="col-md-6">
+            <div class="info-item d-flex align-items-center" data-aos="fade-up" data-aos-delay="300">
+              <i class="icon bi bi-telephone flex-shrink-0"></i>
+              <div>
+                <h3>Call Us</h3>
+                <p>8xxxx xxxx9</p>
+              </div>
+            </div>
+          </div><!-- End Info Item -->
+
+          <div class="col-md-6">
+            <div class="info-item d-flex align-items-center" data-aos="fade-up" data-aos-delay="400">
+              <i class="icon bi bi-envelope flex-shrink-0"></i>
+              <div>
+                <h3>Email Us</h3>
+                <p>info@example.com</p>
+              </div>
+            </div>
+          </div><!-- End Info Item -->
+
+          <div class="col-md-6">
+            <div class="info-item d-flex align-items-center" data-aos="fade-up" data-aos-delay="500">
+              <i class="icon bi bi-clock flex-shrink-0"></i>
+              <div>
+                <h3>Opening Hours<br></h3>
+                <p><strong>Mon-Sun:</strong> 11:30AM - 10:30PM</p>
+              </div>
+            </div>
+          </div><!-- End Info Item -->
+
+        </div>
+      </div>
+</section>
+
+<section>
+   <div class="container ">
+           <div class="row justify-content-center">
+              <div class="col-md-8">
+             <form  method="post" enctype="multipart/form-data">
+              {% csrf_token %}
+                {{form|crispy}}
+            <div class="col-md-12 text-center">
+              {% if messages %}
+              {% for message in messages %}
+              <div class="alert alert-{{ message.tags }}">{{ message }}</div>
+              {% endfor %}
+              {% endif %}
+              <button class="btn btn-danger" type="submit">Send Message</button>
+            </div>
+
+           </form>
+
+           </div>
+
+      </div>
+  </div>
+    </section><!-- /Contact Section -->
+
+
+{% endblock %}
+

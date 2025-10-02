@@ -1,0 +1,43 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block content %}
+<!-- Menu Section -->
+    <section id="menu" class="menu section">
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2 class="text-light">Menu</h2>
+        <p><span>Check Our</span> <span class="description-title">Delicious Menu</span></p>
+      </div><!-- End Section Title -->
+      <div class="container">
+
+
+
+
+      <h2>{{category.name}}</h2>
+
+            <div class="row gy-5">
+                  {% for item in items %}
+
+              <div class="col-lg-4 menu-item d-flex flex-column align-items-center text-center">
+                <a href="{{item.image.url}}" class="glightbox"><img src="{{item.image.url}}" class="menu-img img-fluid" alt="" style="width:300px; height:200px; object-fit:cover; display:block; border-radius:8px;"></a>
+               <div>
+                <h4 class="text-success" style="margin-top:10px;">
+                    {{item.name}}</h4><br>
+                      <p class="text-secondary"> {{item.description}}
+                   </p>
+                   <h3 class="price text-danger">
+                   ₹{{item.price}}
+                </h3>
+                 </div>
+              </div><!-- Menu Item -->
+                {% endfor %}
+            </div>
+
+          </div><!-- End Starter Menu Content -->
+
+
+        </div>
+
+      </div>
+</section> <!--End Menu section -->
+{% endblock %}
